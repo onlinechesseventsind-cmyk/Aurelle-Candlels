@@ -71,21 +71,21 @@ export function Hero() {
             Hand-poured in small batches · Est. 2019
           </motion.p>
 
-          <h1 className="mt-6 font-serif text-[2.6rem] font-medium leading-[0.97] tracking-[-0.02em] text-ivory min-[400px]:text-[3.05rem] sm:text-[4.3rem] lg:text-[4.9rem] xl:text-[5.5rem]">
-            <span className="block overflow-hidden pb-1">
+          <h1 className="mt-6 flow-root font-serif text-[2.6rem] font-medium leading-[0.97] tracking-[-0.02em] text-ivory min-[400px]:text-[3.05rem] sm:text-[4.3rem] lg:text-[4.9rem] xl:text-[5.5rem]">
+            <span className="line-mask">
               <motion.span
                 className="block"
-                initial={shouldReduceMotion ? false : { y: '112%' }}
+                initial={shouldReduceMotion ? false : { y: '130%' }}
                 animate={{ y: '0%' }}
                 transition={{ duration: 1.1, ease: EASE_LUX, delay: 0.3 }}
               >
                 Create Moments
               </motion.span>
             </span>
-            <span className="block overflow-hidden pb-2">
+            <span className="line-mask">
               <motion.span
                 className="block"
-                initial={shouldReduceMotion ? false : { y: '112%' }}
+                initial={shouldReduceMotion ? false : { y: '130%' }}
                 animate={{ y: '0%' }}
                 transition={{ duration: 1.1, ease: EASE_LUX, delay: 0.44 }}
               >

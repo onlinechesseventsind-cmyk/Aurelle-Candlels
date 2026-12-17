@@ -187,6 +187,17 @@
     text-transform: uppercase;
   }
 
+  /* Masked line for slide-up display headings. The bottom padding leaves room
+     for descenders (g, p, italic tails) that hang below tight line-heights;
+     the negative margin keeps the leading visually unchanged. Pair with
+     `flow-root` on the heading so the negative margin doesn't collapse out. */
+  .line-mask {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 0.18em;
+    margin-bottom: -0.18em;
+  }
+
   .display {
     font-family: var(--font-serif);
     font-weight: 500;

@@ -62,13 +62,13 @@ export function LifestyleBanner() {
 
         <h2
           id="lifestyle-heading"
-          className="mt-6 max-w-4xl font-serif text-[2.6rem] font-medium leading-[1.02] tracking-[-0.015em] text-ivory min-[420px]:text-[3.1rem] sm:text-[4.1rem] lg:text-[5rem]"
+          className="mt-6 flow-root max-w-4xl font-serif text-[2.6rem] font-medium leading-[1.02] tracking-[-0.015em] text-ivory min-[420px]:text-[3.1rem] sm:text-[4.1rem] lg:text-[5rem]"
         >
           {lines.map((line, index) => (
-            <span key={line.text} className="block overflow-hidden pb-1">
+            <span key={line.text} className="line-mask">
               <motion.span
                 className="block"
-                initial={shouldReduceMotion ? false : { y: '112%' }}
+                initial={shouldReduceMotion ? false : { y: '130%' }}
                 whileInView={{ y: '0%' }}
                 viewport={{ once: true, amount: 0.5 }}
                 transition={{ duration: 1, ease: EASE_LUX, delay: 0.12 + index * 0.13 }}
